@@ -26,5 +26,5 @@ setup(
         "Operating System :: OS Independent",
     ],
     python_requires='>=3.6',
-    install_requires=["cryptography==42.0.8"],
+    install_requires=["cryptography==50.0.0"],
 )
